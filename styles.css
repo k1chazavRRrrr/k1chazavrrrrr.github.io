@@ -217,7 +217,7 @@ a:focus-visible {
 
 @media screen and (prefers-reduced-motion: no-preference) {
   .terminal-prompt[data-output-fade] ~ :not(:focus-within) {
-    transition: opacity 90ms ease-out;
+    transition: opacity 180ms ease-out;
   }
 }
 
