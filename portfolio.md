@@ -1,6 +1,6 @@
 # Ivan Tyryshkin
 
-Computer science student building software in Java and seeking backend and software engineering internships. Year 1: **90.2% (First Class)**.
+Second-year computer science student building software in Java and seeking backend and software engineering internships. Year 1: **90.2% (First Class)**.
 
 [Portfolio website](https://k1chazavrrrrr.github.io/)
 
