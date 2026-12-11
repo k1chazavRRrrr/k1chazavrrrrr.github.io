@@ -69,6 +69,15 @@
   transform: translateY(-50%);
 }
 
+.terminal-markdown {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: var(--content-inset);
+  display: grid;
+  place-items: center;
+  min-inline-size: var(--space-24);
+}
+
 .terminal-tabs {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
