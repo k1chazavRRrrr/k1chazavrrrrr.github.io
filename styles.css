@@ -192,6 +192,41 @@ a:focus-visible {
   overflow-wrap: anywhere;
 }
 
+@media screen {
+  .terminal-prompt[data-typing] {
+    position: relative;
+    visibility: hidden;
+  }
+
+  .terminal-prompt-typed {
+    position: absolute;
+    inset: 0;
+    visibility: visible;
+    pointer-events: none;
+  }
+
+  .terminal-prompt[data-typing] ~ :not(:focus-within) {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.terminal-prompt[data-output-fade] ~ * {
+  transition: none;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .terminal-prompt[data-output-fade] ~ :not(:focus-within) {
+    transition: opacity 90ms ease-out;
+  }
+}
+
+@media print {
+  .terminal-prompt-typed {
+    display: none;
+  }
+}
+
 .eyebrow {
   margin: 0 0 var(--space-8);
   color: var(--muted);
@@ -345,6 +380,10 @@ h1 {
 .project-stack {
   margin-top: var(--space-4);
   color: var(--muted);
+}
+
+.project-index {
+  margin-block-end: var(--space-24);
 }
 
 .project-gallery {

@@ -37,6 +37,7 @@
       </div>
       <p class="intro-result">Year 1: <strong>90.2% (First Class)</strong></p>
       <p class="intro-summary">I build software in <strong>Java</strong> and am looking for backend and software engineering internships.</p>
+      <p><a href="#projects">View projects</a></p>
     </section>
 
     <section class="skills" id="skills" tabindex="-1" aria-labelledby="skills-title">
@@ -69,9 +70,24 @@
     <section class="projects" id="projects" tabindex="-1" aria-labelledby="projects-title">
       <p class="terminal-prompt" aria-hidden="true">ivan@portfolio:~/projects $ <wbr>ls</p>
       <h2 class="terminal-section-title" id="projects-title">Projects</h2>
+      <dl class="terminal-rows project-index">
+        <div>
+          <dt><a href="#dear-data-title">Dear Data</a></dt>
+          <dd>Java · Processing · SheetDB · <a href="https://github.com/k1chazavRRrrr/Dear-Data-Project" aria-label="Dear Data on GitHub">GitHub</a></dd>
+        </div>
+        <div>
+          <dt><a href="#java-platformer-title">Java 2D Platformer</a></dt>
+          <dd>Java · CityEngine · <a href="https://github.com/k1chazavRRrrr/Java-platformer" aria-label="Java 2D Platformer on GitHub">GitHub</a></dd>
+        </div>
+        <div>
+          <dt><a href="#finsight-title">FinSight</a></dt>
+          <dd>Fintech hackathon · Team lead</dd>
+        </div>
+      </dl>
+
       <article class="project-entry project-entry-featured" aria-labelledby="dear-data-title">
         <div class="project-heading">
-          <h3 id="dear-data-title">Dear Data</h3>
+          <h3 id="dear-data-title" tabindex="-1">Dear Data</h3>
           <a href="https://github.com/k1chazavRRrrr/Dear-Data-Project" aria-label="Dear Data on GitHub">GitHub</a>
         </div>
         <p class="project-stack">Java · Processing · Google Sheets · SheetDB</p>
@@ -80,18 +96,24 @@
         <div class="project-gallery">
           <figure>
             <img src="assets/dear-data-overview.webp" srcset="assets/dear-data-overview-640.webp 640w, assets/dear-data-overview.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="858" loading="lazy" alt="Daily mood line chart with colour-coded observations and a date picker on the left.">
-            <figcaption>Daily mood chart</figcaption>
+            <figcaption>
+              The chart connects mood observations across the selected day.<br>
+              <a href="assets/dear-data-overview.webp">View larger mood chart</a>
+            </figcaption>
           </figure>
           <figure>
             <img src="assets/dear-data-tooltip.webp" srcset="assets/dear-data-tooltip-640.webp 640w, assets/dear-data-tooltip.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="850" loading="lazy" alt="Selected chart point with a tooltip showing the time, emotion, activity, and mood score.">
-            <figcaption>Details for a selected observation</figcaption>
+            <figcaption>
+              The selected point’s tooltip shows the time, emotion, activity, and mood score.<br>
+              <a href="assets/dear-data-tooltip.webp">View larger observation detail</a>
+            </figcaption>
           </figure>
         </div>
       </article>
 
       <article class="project-entry" aria-labelledby="java-platformer-title">
         <div class="project-heading">
-          <h3 id="java-platformer-title">Java 2D Platformer</h3>
+          <h3 id="java-platformer-title" tabindex="-1">Java 2D Platformer</h3>
           <a href="https://github.com/k1chazavRRrrr/Java-platformer" aria-label="Java 2D Platformer on GitHub">GitHub</a>
         </div>
         <p class="project-stack">Java · Swing · CityEngine · JBox2D</p>
@@ -100,28 +122,40 @@
         <div class="project-gallery">
           <figure>
             <img src="assets/javaPlatformerMainMenu.webp" srcset="assets/javaPlatformerMainMenu-640.webp 640w, assets/javaPlatformerMainMenu.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="731" loading="lazy" alt="Level selection menu with previews of all three levels and only level one unlocked.">
-            <figcaption>Level selection menu</figcaption>
+            <figcaption>
+              The menu previews all three levels and shows which are unlocked.<br>
+              <a href="assets/javaPlatformerMainMenu.webp">View larger level menu</a>
+            </figcaption>
           </figure>
           <figure>
             <img src="assets/javaPlatformerLvl3.webp" srcset="assets/javaPlatformerLvl3-640.webp 640w, assets/javaPlatformerLvl3.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="731" loading="lazy" alt="The player faces lasers and spikes on an upper platform, with an exit portal and a ghost below.">
-            <figcaption>Level three gameplay</figcaption>
+            <figcaption>
+              In level three, lasers and spikes sit above the exit portal.<br>
+              <a href="assets/javaPlatformerLvl3.webp">View larger level three screenshot</a>
+            </figcaption>
           </figure>
         </div>
       </article>
 
       <article class="project-entry" aria-labelledby="finsight-title">
-        <h3 id="finsight-title">FinSight</h3>
+        <h3 id="finsight-title" tabindex="-1">FinSight</h3>
         <p class="project-stack">Fintech hackathon · Team lead</p>
         <p>I proposed FinSight and defined its features, then led a team of four that built and deployed a working demo in a two-hour, AI-assisted hackathon.</p>
         <p>The web app helps small businesses assess their financial stability as revenue, expenses, or inflation change. The demo included a scenario lab for comparing outcomes, forecasts based on adjustable assumptions, and a conversational AI analyst.</p>
         <div class="project-gallery">
           <figure>
             <img src="assets/finsight-scenario-lab-feature.webp" srcset="assets/finsight-scenario-lab-feature-640.webp 640w, assets/finsight-scenario-lab-feature.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="599" loading="lazy" alt="Scenario Lab showing selected pricing and hosting changes and a chart comparing baseline and simulated operating profit.">
-            <figcaption>Scenario Lab</figcaption>
+            <figcaption>
+              Compare baseline operating profit with the result of changing prices and hosting costs.<br>
+              <a href="assets/finsight-scenario-lab-feature.webp">View larger Scenario Lab screenshot</a>
+            </figcaption>
           </figure>
           <figure>
             <img src="assets/finsight-forecasts-feature.webp" srcset="assets/finsight-forecasts-feature-640.webp 640w, assets/finsight-forecasts-feature.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="599" loading="lazy" alt="Forecast dashboard with adjustable growth and inflation assumptions above a chart of projected revenue, expenses, and operating profit.">
-            <figcaption>Forecasts</figcaption>
+            <figcaption>
+              Growth and inflation assumptions sit above projected revenue, expenses, and profit.<br>
+              <a href="assets/finsight-forecasts-feature.webp">View larger forecast screenshot</a>
+            </figcaption>
           </figure>
         </div>
       </article>
