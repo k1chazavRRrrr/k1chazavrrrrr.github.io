@@ -6,7 +6,7 @@
   --raised: #252a2d;
   --text: #f1f3ed;
   --muted: #abb6b2;
-  --accent: #b9efa4;
+  --accent: #c7b7ff;
   --line: #40484f;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --space-4: 0.25rem;
@@ -86,7 +86,7 @@
   padding-inline: var(--space-4);
   color: var(--muted);
   text-align: center;
-  text-decoration: none;
+  text-decoration: underline transparent;
   overflow-wrap: anywhere;
 }
 
@@ -94,10 +94,10 @@
   grid-column: span 3;
 }
 
-.terminal-tabs a:hover,
-.terminal-tabs a[aria-current] {
+.terminal-tabs a[aria-current],
+.terminal-tabs a:focus-visible {
   color: var(--accent);
-  text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
 .terminal-tabs a[aria-current] {
@@ -130,6 +130,30 @@
 a {
   color: var(--accent);
   text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, currentColor 65%, transparent);
+  transition: none;
+}
+
+a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+:where([data-mouse-hover]) a[href]:hover {
+  text-decoration-color: currentColor;
+}
+
+:where([data-mouse-hover]) .terminal-tabs a:hover {
+  color: var(--accent);
+}
+
+:where([data-mouse-hover]) .intro-title a:hover {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :where([data-mouse-hover]) a[href]:hover:not([aria-current], :focus-visible) {
+    transition: var(--link-hover-property, text-decoration-color) 150ms ease-out;
+  }
 }
 
 :focus-visible {
@@ -175,6 +199,8 @@ a {
 .intro-title a {
   flex: none;
   border-radius: 50%;
+  --link-hover-property: box-shadow;
+  box-shadow: 0 0 0 2px transparent;
 }
 
 .intro-portrait {

@@ -20,3 +20,17 @@ function updateSection() {
 
 addEventListener('hashchange', updateSection);
 updateSection();
+
+let mouseHover = false;
+
+function updateMouseHover(event) {
+  const hovering = event.pointerType === 'mouse';
+  if (hovering === mouseHover) return;
+
+  mouseHover = hovering;
+  document.documentElement.toggleAttribute('data-mouse-hover', hovering);
+}
+
+addEventListener('pointerover', updateMouseHover);
+addEventListener('pointermove', updateMouseHover);
+addEventListener('pointerdown', updateMouseHover);
