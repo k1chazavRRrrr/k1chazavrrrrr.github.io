@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ivan Tyryshkin, computer science student seeking backend and software engineering internships.">
+  <title>Ivan Tyryshkin | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="terminal">
+  <header>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="terminal-title">
+      <span class="terminal-dots" aria-hidden="true"></span>
+      <span>ivan@portfolio: ~</span>
+    </div>
+    <nav class="terminal-tabs" aria-label="Main">
+      <a href="#home" aria-label="Home" aria-current="location">~/home</a>
+      <a href="#skills" aria-label="Technical skills">~/skills</a>
+      <a href="#education" aria-label="Education">~/education</a>
+      <a href="#projects" aria-label="Projects">~/projects</a>
+      <a href="#contact" aria-label="Contact">~/contact</a>
+    </nav>
+  </header>
+
+  <main class="terminal-content" id="main" tabindex="-1">
+    <section class="intro" id="home" tabindex="-1" aria-labelledby="name">
+      <p class="terminal-prompt" aria-hidden="true">ivan@portfolio:~ $ <wbr>whoami</p>
+      <p class="eyebrow">Computer science student</p>
+      <div class="intro-title">
+        <h1 id="name">Ivan Tyryshkin</h1>
+        <a href="https://www.linkedin.com/in/ivantyryshkin/" aria-label="Ivan Tyryshkin on LinkedIn">
+          <img class="intro-portrait" src="assets/linkedinLogo.webp" width="160" height="160" alt="">
+        </a>
+      </div>
+      <p class="intro-result">Year 1: <strong>90.2% (First Class)</strong></p>
+      <p class="intro-summary">I build software in <strong>Java</strong> and am looking for backend and software engineering internships.</p>
+    </section>
+
+    <section class="skills" id="skills" tabindex="-1" aria-labelledby="skills-title">
+      <p class="terminal-prompt" aria-hidden="true">ivan@portfolio:~/skills $ <wbr>cat skills.txt</p>
+      <h2 class="terminal-section-title" id="skills-title">Technical skills</h2>
+      <dl class="terminal-rows">
+        <div><dt>Languages</dt><dd><strong>Java</strong>, C++, SQL</dd></div>
+        <div><dt>Integration</dt><dd>REST API integration, JSON parsing</dd></div>
+        <div><dt>Tools</dt><dd>Git</dd></div>
+      </dl>
+    </section>
+
+    <section class="education" id="education" tabindex="-1" aria-labelledby="education-title">
+      <p class="terminal-prompt" aria-hidden="true">ivan@portfolio:~/education $ <wbr>cat education.txt</p>
+      <h2 class="terminal-section-title" id="education-title">Education</h2>
+      <p class="education-date">2025–2028</p>
+      <p class="education-degree"><span class="terminal-tag" aria-hidden="true">EDU</span> <strong>BSc Computer Science</strong><br>
+        City St George’s, University of London</p>
+      <p>Outstanding Stage 1 Student Award, Department of Computer Science (2025–2026).</p>
+      <h3>Selected module marks</h3>
+      <dl class="terminal-rows education-marks">
+        <div><dt><strong>Programming in Java</strong></dt><dd><strong>96.3%</strong></dd></div>
+        <div><dt>Mathematics for Computing</dt><dd>95.8%</dd></div>
+        <div><dt>Systems Architecture</dt><dd>94.8%</dd></div>
+        <div><dt>Databases</dt><dd>88.5%</dd></div>
+        <div><dt>Introduction to Algorithms</dt><dd>91%</dd></div>
+      </dl>
+    </section>
+
+    <section class="projects" id="projects" tabindex="-1" aria-labelledby="projects-title">
+      <p class="terminal-prompt" aria-hidden="true">ivan@portfolio:~/projects $ <wbr>ls</p>
+      <h2 class="terminal-section-title" id="projects-title">Projects</h2>
+      <article class="project-entry project-entry-featured" aria-labelledby="dear-data-title">
+        <div class="project-heading">
+          <h3 id="dear-data-title">Dear Data</h3>
+          <a href="https://github.com/k1chazavRRrrr/Dear-Data-Project" aria-label="Dear Data on GitHub">GitHub</a>
+        </div>
+        <p class="project-stack">Java · Processing · Google Sheets · SheetDB</p>
+        <p>I built an interactive mood visualisation where you can switch between days, click points to see the emotion and activity behind each entry, and view summary statistics.</p>
+        <p>Responses are stored in Google Sheets and served as JSON through the SheetDB REST API. The Java/Processing sketch parses and groups them by day to draw the charts and calculate statistics.</p>
+        <div class="project-gallery">
+          <figure>
+            <img src="assets/dear-data-overview.webp" srcset="assets/dear-data-overview-640.webp 640w, assets/dear-data-overview.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="858" loading="lazy" alt="Daily mood line chart with colour-coded observations and a date picker on the left.">
+            <figcaption>Daily mood chart</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/dear-data-tooltip.webp" srcset="assets/dear-data-tooltip-640.webp 640w, assets/dear-data-tooltip.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="850" loading="lazy" alt="Selected chart point with a tooltip showing the time, emotion, activity, and mood score.">
+            <figcaption>Details for a selected observation</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project-entry" aria-labelledby="java-platformer-title">
+        <div class="project-heading">
+          <h3 id="java-platformer-title">Java 2D Platformer</h3>
+          <a href="https://github.com/k1chazavRRrrr/Java-platformer" aria-label="Java 2D Platformer on GitHub">GitHub</a>
+        </div>
+        <p class="project-stack">Java · Swing · CityEngine · JBox2D</p>
+        <p>I built a three-level platformer using CityEngine for physics and collision handling. An abstract <code>GameLevel</code> class gives each level the same structure while letting it define its own layout and gameplay elements.</p>
+        <p>The game saves unlocked levels to a local file so players keep their progress after restarting. They can reset saved progress from the level-selection menu.</p>
+        <div class="project-gallery">
+          <figure>
+            <img src="assets/javaPlatformerMainMenu.webp" srcset="assets/javaPlatformerMainMenu-640.webp 640w, assets/javaPlatformerMainMenu.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="731" loading="lazy" alt="Level selection menu with previews of all three levels and only level one unlocked.">
+            <figcaption>Level selection menu</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/javaPlatformerLvl3.webp" srcset="assets/javaPlatformerLvl3-640.webp 640w, assets/javaPlatformerLvl3.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="731" loading="lazy" alt="The player faces lasers and spikes on an upper platform, with an exit portal and a ghost below.">
+            <figcaption>Level three gameplay</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project-entry" aria-labelledby="finsight-title">
+        <h3 id="finsight-title">FinSight</h3>
+        <p class="project-stack">Fintech hackathon · Team lead</p>
+        <p>I proposed FinSight and defined its features, then led a team of four that built and deployed a working demo in a two-hour, AI-assisted hackathon.</p>
+        <p>The web app helps small businesses assess their financial stability as revenue, expenses, or inflation change. The demo included a scenario lab for comparing outcomes, forecasts based on adjustable assumptions, and a conversational AI analyst.</p>
+        <div class="project-gallery">
+          <figure>
+            <img src="assets/finsight-scenario-lab-feature.webp" srcset="assets/finsight-scenario-lab-feature-640.webp 640w, assets/finsight-scenario-lab-feature.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="599" loading="lazy" alt="Scenario Lab showing selected pricing and hosting changes and a chart comparing baseline and simulated operating profit.">
+            <figcaption>Scenario Lab</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/finsight-forecasts-feature.webp" srcset="assets/finsight-forecasts-feature-640.webp 640w, assets/finsight-forecasts-feature.webp 1000w" sizes="auto, (min-width: 48rem) 20rem, calc(100vw - 3.5rem - clamp(2rem, 8vw, 4rem) - 4px)" width="1000" height="599" loading="lazy" alt="Forecast dashboard with adjustable growth and inflation assumptions above a chart of projected revenue, expenses, and operating profit.">
+            <figcaption>Forecasts</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section class="contact" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <p class="terminal-prompt" aria-hidden="true">ivan@portfolio:~/contact $ <wbr>cat contact.json</p>
+      <h2 class="terminal-section-title" id="contact-title">Contact</h2>
+      <dl class="terminal-rows">
+        <div><dt>Email</dt><dd><a href="mailto:Ivan.tyryshkin21@gmail.com">Ivan.tyryshkin21@gmail.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ivantyryshkin/">ivantyryshkin</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/k1chazavRRrrr">k1chazavRRrrr</a></dd></div>
+      </dl>
+      <p class="terminal-prompt terminal-end" aria-hidden="true">$ <span class="terminal-cursor"></span></p>
+    </section>
+  </main>
+  <footer class="terminal-status">
+    <span>NORMAL</span>
+    <span id="terminal-section">Home</span>
+    <span>Java · SQL</span>
+  </footer>
+</body>
+</html>
